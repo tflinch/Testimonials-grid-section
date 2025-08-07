@@ -68,20 +68,14 @@
 @layer base {
   body {
     font-family: 'Arial', sans-serif;
-    background-color: #121212;
+    background-color: #ecf2f7;
     color: #ffffff;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 9rem;
+    padding: 3rem;
     color: white;
-  }
-
-  h1,
-  h2,
-  h3 {
-    color: #f0f0f0;
   }
 
   p {
@@ -129,6 +123,9 @@
     justify-content: center;
     padding: 1.5rem;
     background-color: teal;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
   .testimonials__card-header {
     display: flex;
@@ -148,21 +145,36 @@
   }
   .testimonials__card:nth-child(1) {
     grid-area: card-one;
+    background-color: #733fc7;
   }
 
   .testimonials__card:nth-child(2) {
     grid-area: card-two;
+    background-color: #48556a;
   }
 
   .testimonials__card:nth-child(3) {
     grid-area: card-three;
+    background-color: #ffffff;
+    color: black;
+
+    h4 {
+      color: black;
+    }
   }
 
   .testimonials__card:nth-child(4) {
     grid-area: card-four;
+    background-color: #19202d;
   }
 
   .testimonials__card:nth-child(5) {
     grid-area: card-five;
+    background-color: #ffffff;
+    color: black;
   }
+
+  /* .attribution {
+    margin: 10rem auto;
+  } */
 }
